@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Image Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Logo Background Creator</h1>
+            <p>Upload your square logo and see it on all available backgrounds</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <input type="file" id="logoInput" accept="image/*" hidden>
+                <div class="upload-content">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <p>Click, drag & drop, or paste your logo</p>
+                    <span class="upload-hint">Square logo recommended (Ctrl+V / Cmd+V to paste)</span>
+                </div>
+            </div>
+            <div class="logo-preview" id="logoPreview" style="display: none;">
+                <img id="previewImage" alt="Logo preview">
+                <button class="btn-secondary" id="changeLogoBtn">Change Logo</button>
+            </div>
+        </div>
+
+        <div class="controls" id="controls" style="display: none;">
+            <div class="control-group">
+                <label for="logoSize">Logo Size:</label>
+                <input type="range" id="logoSize" min="20" max="80" value="50">
+                <span id="sizeValue">50%</span>
+            </div>
+            <!-- <div class="control-group">
+                <label for="logoPosition">Logo Position:</label>
+                <select id="logoPosition">
+                    <option value="center">Center</option>
+                    <option value="top-left">Top Left</option>
+                    <option value="top-right">Top Right</option>
+                    <option value="bottom-left">Bottom Left</option>
+                    <option value="bottom-right">Bottom Right</option>
+                </select>
+            </div> -->
+        </div>
+
+        <div class="previews-grid" id="previewsGrid" style="display: none;">
+            <!-- Preview cards will be generated here -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
